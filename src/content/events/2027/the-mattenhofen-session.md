@@ -2,7 +2,7 @@
 title: The Mattenhof Session
 subtitle: Berne Allstars
 date: 2027-01-10T17:00:00+01:00
-location: Bärtschihus, Gümligen
+location: Mattenhofsaal, Muri bei Gümligen
 prices: [30, 40, 20]
 cover: './images/the-mattenhof-session.webp'
 copyright: Berne Allstars
