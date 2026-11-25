@@ -1,7 +1,7 @@
 ---
 title: Elina Duni & Rob Luft
 subtitle: Reaching for the Moon
-date: 2027-01-29T17:00:00+02:00
+date: 2027-01-29T20:00:00+01:00
 location: Bärtschihus, Gümligen
 prices: [30, 38, 15]
 cover: './images/elina-duni-rob-luft.webp'
