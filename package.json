@@ -28,23 +28,23 @@
     "test:ui": "playwright test --ui"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.12",
+    "astro": "^7.5.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
-    "sharp": "^0.35.5",
-    "tailwind-merge": "^3.7.0",
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
-    "netlify-cli": "^27.19.0",
-    "prettier": "^3.10.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "netlify-cli": "^27.33.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3"
